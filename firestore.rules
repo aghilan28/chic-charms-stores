@@ -167,7 +167,7 @@ service cloud.firestore {
       return val is string
         && val.size() > 0
         && val.size() <= 1000
-        && (val.matches("^https://.*") || val.matches("^http://.*"));
+        && (val.matches("^https://.*") || val.matches("^http://.*") || val.matches("^(\\.?/)?images/.*"));
     }
 
     function validOptionalProductUrl(fieldName) {
